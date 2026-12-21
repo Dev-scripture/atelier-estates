@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800">
+  <rect width="600" height="800" fill="#203B32"/>
+  <circle cx="300" cy="315" r="112" fill="none" stroke="#B79A70" stroke-width="2"/>
+  <path d="M300 255c-38 0-64 30-64 68 0 39 27 70 64 70s64-31 64-70c0-38-26-68-64-68Zm0 164c-74 0-134 45-134 100v31h268v-31c0-55-60-100-134-100Z" fill="#F5F2EA" opacity=".88"/>
+  <text x="300" y="690" fill="#B79A70" font-family="Georgia, serif" font-size="22" letter-spacing="12" text-anchor="middle">ATELIER ESTATES</text>
+</svg>

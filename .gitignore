@@ -1,0 +1,26 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+data/*.db
+data/*.db-*
+uploads/*
+!uploads/.gitkeep
+*.log
+.DS_Store
+
+# Local QA and tooling
+qa/
+.tmp/
+.cache/
+.npm-cache/
+.assets-source/
+candidates-report.txt
+extra-report.txt
+interiors-report.txt
+image-stats.json
+image-final-classifications.json
+public/images/candidates/
+public/images/contact-*.jpg
+public/images/test*.jpg

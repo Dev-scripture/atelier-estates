@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://atelierestates.com/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://atelierestates.com/properties</loc><changefreq>daily</changefreq><priority>0.9</priority></url>
+  <url><loc>https://atelierestates.com/developments</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://atelierestates.com/agents</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://atelierestates.com/about</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://atelierestates.com/contact</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://atelierestates.com/sell</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://atelierestates.com/properties/meridian-house</loc><priority>0.8</priority></url>
+  <url><loc>https://atelierestates.com/properties/villa-serenita</loc><priority>0.8</priority></url>
+  <url><loc>https://atelierestates.com/properties/glass-pavilion</loc><priority>0.8</priority></url>
+  <url><loc>https://atelierestates.com/properties/aurelia-penthouse</loc><priority>0.8</priority></url>
+  <url><loc>https://atelierestates.com/properties/casa-lume</loc><priority>0.8</priority></url>
+  <url><loc>https://atelierestates.com/properties/skyline-residence</loc><priority>0.8</priority></url>
+  <url><loc>https://atelierestates.com/properties/maison-rive</loc><priority>0.8</priority></url>
+  <url><loc>https://atelierestates.com/properties/emerald-crest</loc><priority>0.8</priority></url>
+  <url><loc>https://atelierestates.com/properties/ikoyi-house</loc><priority>0.8</priority></url>
+  <url><loc>https://atelierestates.com/properties/asokoro-villa</loc><priority>0.8</priority></url>
+  <url><loc>https://atelierestates.com/properties/waterhouse</loc><priority>0.8</priority></url>
+  <url><loc>https://atelierestates.com/properties/atelier-loft</loc><priority>0.8</priority></url>
+  <url><loc>https://atelierestates.com/developments/azure-heights</loc><priority>0.7</priority></url>
+  <url><loc>https://atelierestates.com/developments/the-observatory</loc><priority>0.7</priority></url>
+  <url><loc>https://atelierestates.com/developments/emerald-court</loc><priority>0.7</priority></url>
+  <url><loc>https://atelierestates.com/agents/1</loc><priority>0.5</priority></url>
+  <url><loc>https://atelierestates.com/agents/2</loc><priority>0.5</priority></url>
+  <url><loc>https://atelierestates.com/agents/3</loc><priority>0.5</priority></url>
+  <url><loc>https://atelierestates.com/agents/4</loc><priority>0.5</priority></url>
+  <url><loc>https://atelierestates.com/agents/5</loc><priority>0.5</priority></url>
+  <url><loc>https://atelierestates.com/agents/6</loc><priority>0.5</priority></url>
+  <url><loc>https://atelierestates.com/privacy</loc><priority>0.3</priority></url>
+  <url><loc>https://atelierestates.com/terms</loc><priority>0.3</priority></url>
+  <url><loc>https://atelierestates.com/credits</loc><priority>0.3</priority></url>
+</urlset>

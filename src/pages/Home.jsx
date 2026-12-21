@@ -313,7 +313,7 @@ export default function Home() {
               <div className="signature-visual">
                 <img
                   key={currentSignature.images?.[0]?.url}
-                  src={currentSignature.images?.[0]?.url}
+                  src={assetUrl(currentSignature.images?.[0]?.url)}
                   alt={currentSignature.images?.[0]?.alt || currentSignature.title}
                   loading="lazy"
                 />

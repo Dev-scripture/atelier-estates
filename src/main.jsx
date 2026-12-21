@@ -19,9 +19,12 @@ import App from './App.jsx';
 import { AuthProvider } from './context/AuthContext.jsx';
 import { ToastProvider } from './context/ToastContext.jsx';
 
+const baseUrl = import.meta.env.BASE_URL || '/';
+const routerBasename = baseUrl === '/' ? undefined : baseUrl.replace(/\/$/, '');
+
 ReactDOM.createRoot(document.getElementById('root')).render(
   <React.StrictMode>
-    <BrowserRouter>
+    <BrowserRouter basename={routerBasename}>
       <AuthProvider>
         <ToastProvider>
           <App />

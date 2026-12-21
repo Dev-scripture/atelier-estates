@@ -24,7 +24,7 @@ import Reveal from '../components/Reveal.jsx';
 import { api } from '../lib/api.js';
 import { useAuth } from '../context/AuthContext.jsx';
 import { useToast } from '../context/ToastContext.jsx';
-import { agentImage, formatArea, formatNumber, formatPrice } from '../lib/format.js';
+import { agentImage, assetUrl, formatArea, formatNumber, formatPrice } from '../lib/format.js';
 
 export default function PropertyDetail() {
   const { slug } = useParams();
@@ -162,7 +162,7 @@ export default function PropertyDetail() {
         <div className="property-gallery-main">
           <button type="button" onClick={() => setLightboxOpen(true)} aria-label="Open photograph viewer">
             <img
-              src={mainImage?.url || '/images/og-atelier.jpg'}
+              src={assetUrl(mainImage?.url || '/images/og-atelier.jpg')}
               alt={mainImage?.alt || property.title}
               fetchPriority="high"
             />
@@ -177,7 +177,7 @@ export default function PropertyDetail() {
               className={index === galleryIndex ? 'is-active' : ''}
               onClick={() => setGalleryIndex(index)}
             >
-              <img src={image.url} alt={image.alt || `${property.title} photograph ${index + 1}`} loading="lazy" />
+              <img src={assetUrl(image.url)} alt={image.alt || `${property.title} photograph ${index + 1}`} loading="lazy" />
             </button>
           ))}
           {images.length > 4 ? (

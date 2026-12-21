@@ -21,7 +21,7 @@ import PropertySkeleton from '../components/PropertySkeleton.jsx';
 import Reveal from '../components/Reveal.jsx';
 import NewsletterForm from '../components/NewsletterForm.jsx';
 import { api } from '../lib/api.js';
-import { formatPrice } from '../lib/format.js';
+import { assetUrl, formatPrice } from '../lib/format.js';
 
 const experienceItems = [
   {
@@ -147,8 +147,12 @@ export default function Home() {
       <section className="home-hero" ref={heroRef}>
         <div className="home-hero-media">
           <picture>
-            <source media="(max-width: 720px)" srcSet="/images/hero-mobile.webp" />
-            <img src="/images/hero.webp" alt="Contemporary luxury villa with an infinity pool at dusk" fetchPriority="high" />
+            <source media="(max-width: 720px)" srcSet={assetUrl('/images/hero-mobile.webp')} />
+            <img
+              src={assetUrl('/images/hero.webp')}
+              alt="Contemporary luxury villa with an infinity pool at dusk"
+              fetchPriority="high"
+            />
           </picture>
           <span className="home-hero-shade" />
         </div>
@@ -232,7 +236,7 @@ export default function Home() {
             {locations.map((location, index) => (
               <Reveal key={location.id} delay={index * 0.04} className={`location-card location-card-${index + 1}`}>
                 <Link to={`/properties?location=${location.slug}`}>
-                  <img src={location.imageUrl} alt={`${location.name}, ${location.country}`} loading="lazy" />
+                  <img src={assetUrl(location.imageUrl)} alt={`${location.name}, ${location.country}`} loading="lazy" />
                   <span className="location-card-shade" />
                   <span className="location-card-count">
                     {String(location.propertyCount).padStart(2, '0')} {location.propertyCount === 1 ? 'property' : 'properties'}
@@ -256,10 +260,10 @@ export default function Home() {
         <div className="container art-grid">
           <div className="art-media">
             <Reveal variant="image" className="art-media-main">
-              <img src="/images/editorial/art-of-living-main.webp" alt="Modern architecture opening to a landscaped garden" loading="lazy" />
+              <img src={assetUrl('/images/editorial/art-of-living-main.webp')} alt="Modern architecture opening to a landscaped garden" loading="lazy" />
             </Reveal>
             <Reveal variant="image" delay={0.15} className="art-media-small">
-              <img src="/images/editorial/art-of-living-detail.webp" alt="A quiet architectural detail in natural light" loading="lazy" />
+              <img src={assetUrl('/images/editorial/art-of-living-detail.webp')} alt="A quiet architectural detail in natural light" loading="lazy" />
             </Reveal>
             <span className="art-media-caption">Private residence, Cape Town · 2024</span>
           </div>
@@ -372,7 +376,7 @@ export default function Home() {
             </div>
           </div>
           <Reveal variant="image" className="experience-image">
-            <img src="/images/editorial/experience.webp" alt="Architectural interior with natural stone and timber" loading="lazy" />
+            <img src={assetUrl('/images/editorial/experience.webp')} alt="Architectural interior with natural stone and timber" loading="lazy" />
             <div className="experience-image-note">
               <Sparkles size={16} strokeWidth={1.3} />
               <p>Every detail considered. Nothing overstated.</p>
@@ -395,7 +399,7 @@ export default function Home() {
               <Reveal key={development.id} delay={index * 0.06} className="development-card">
                 <Link to={`/developments/${development.slug}`}>
                   <div className="development-card-media">
-                    <img src={development.imageUrl} alt={development.name} loading="lazy" />
+                    <img src={assetUrl(development.imageUrl)} alt={development.name} loading="lazy" />
                     <span className="development-status">{development.completionStatus}</span>
                   </div>
                   <div className="development-card-body">

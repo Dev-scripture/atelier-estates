@@ -1,11 +1,13 @@
 import { Link } from 'react-router-dom';
 import { ArrowLeft } from 'lucide-react';
+import { assetUrl } from '../lib/format.js';
+import { isDemoMode } from '../lib/demoMode.js';
 
 export default function AuthLayout({ image, eyebrow, title, intro, children, quote }) {
   return (
     <div className="auth-shell">
       <div className="auth-visual">
-        <img src={image} alt="" />
+        <img src={assetUrl(image)} alt="" />
         <div className="auth-visual-shade" />
         <Link to="/" className="wordmark wordmark-light auth-wordmark">
           <span>ATELIER</span>
@@ -23,6 +25,14 @@ export default function AuthLayout({ image, eyebrow, title, intro, children, quo
           </Link>
         </div>
         <div className="auth-content">
+          {isDemoMode ? (
+            <p className="auth-demo-note">
+              Static GitHub Pages preview — accounts are disabled.{' '}
+              <a href="https://github.com/Dev-scripture/atelier-estates#quick-start" target="_blank" rel="noreferrer">
+                Run the full app
+              </a>
+            </p>
+          ) : null}
           <p className="eyebrow">{eyebrow}</p>
           <h1 className="display auth-title">{title}</h1>
           {intro ? <p className="auth-intro">{intro}</p> : null}

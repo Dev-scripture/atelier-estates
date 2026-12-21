@@ -1,4 +1,5 @@
 import Reveal from './Reveal.jsx';
+import { assetUrl } from '../lib/format.js';
 
 export default function PageHero({
   eyebrow,
@@ -13,7 +14,7 @@ export default function PageHero({
     <header className={`page-hero ${compact ? 'page-hero-compact' : ''} page-hero-${align}`}>
       {image ? (
         <div className="page-hero-media">
-          <img src={image} alt="" fetchPriority="high" />
+          <img src={assetUrl(image)} alt="" fetchPriority="high" />
           <span className="page-hero-shade" />
         </div>
       ) : null}

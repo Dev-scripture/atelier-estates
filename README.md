@@ -7,6 +7,10 @@
 [![Express](https://img.shields.io/badge/Express-5-203B32?logo=express)](https://expressjs.com)
 [![SQLite](https://img.shields.io/badge/SQLite-node%3Asqlite-B79A70?logo=sqlite)](https://nodejs.org/api/sqlite.html)
 
+**[Live static preview →](https://dev-scripture.github.io/atelier-estates/)**
+
+> The GitHub Pages preview is a read-only demo of the collection. Accounts, enquiries, uploads and the admin studio require the Node API. Run the full application locally with the quick-start below, or connect a hosted API.
+
 A complete full-stack luxury real estate marketplace: editorial front end, Express API, SQLite database, secure authentication, property submissions with editorial approval, favourites, enquiries, viewing appointments, interactive maps and a protected administrative studio.
 
 The visual direction is deliberately restrained: warm ivory, deep forest, charcoal and champagne; Cormorant Garamond and Manrope; architectural photography; generous whitespace; measured motion.
@@ -51,6 +55,26 @@ npm run dev
 - Health check: http://localhost:4100/api/health
 
 The Vite dev server proxies `/api` and `/uploads` to the API. The API port is `4100` rather than `4000` because the host environment may already use `4000`.
+
+### GitHub Pages preview
+
+The repository includes `.github/workflows/deploy-pages.yml`, which builds the static front end for `https://dev-scripture.github.io/atelier-estates/` and deploys it to GitHub Pages.
+
+That build sets `VITE_DEMO_MODE=true`, so the site uses a bundled read-only snapshot of the collection for browsing. Accounts, enquiries, viewing requests, uploads, newsletter signup and the admin studio are deliberately disabled there because GitHub Pages cannot run Express or SQLite. The static preview shows a clear notice and links back to this README.
+
+To reproduce the GitHub Pages build locally:
+
+```bash
+GITHUB_PAGES=true VITE_DEMO_MODE=true npm run build
+cp dist/index.html dist/404.html
+```
+
+On Windows PowerShell:
+
+```powershell
+$env:GITHUB_PAGES="true"; $env:VITE_DEMO_MODE="true"; npm run build
+Copy-Item dist\index.html dist\404.html
+```
 
 ### Demo accounts
 
@@ -156,6 +180,8 @@ Copy `.env.example` to `.env` and set:
 | `SITE_URL` | Yes in production | Public site URL for canonical/OG metadata |
 | `JWT_SECRET` | Yes | Long random signing secret |
 | `DATABASE_PATH` | No | SQLite file path, default `data/atelier.db` |
+| `VITE_DEMO_MODE` | No | `true` for the read-only GitHub Pages build |
+| `GITHUB_PAGES` | No | `true` to build with the `/atelier-estates/` base path |
 | `ADMIN_EMAIL` / `ADMIN_PASSWORD` | Seed only | Bootstrap administrator |
 | `CLOUDINARY_CLOUD_NAME` / `CLOUDINARY_API_KEY` / `CLOUDINARY_API_SECRET` | No | Store uploads in Cloudinary instead of local disk |
 | `RESEND_API_KEY` / `EMAIL_FROM` | No | Send real password-reset emails |

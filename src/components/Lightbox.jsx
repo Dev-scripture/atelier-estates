@@ -2,6 +2,7 @@ import { useEffect } from 'react';
 import { createPortal } from 'react-dom';
 import { ChevronLeft, ChevronRight, X } from 'lucide-react';
 import { useLockBody } from '../lib/useLockBody.js';
+import { assetUrl } from '../lib/format.js';
 
 export default function Lightbox({ images, index, onIndexChange, onClose }) {
   useLockBody(true);
@@ -38,7 +39,7 @@ export default function Lightbox({ images, index, onIndexChange, onClose }) {
         <ChevronLeft size={26} strokeWidth={1.2} />
       </button>
       <figure className="lightbox-figure">
-        <img src={image.url} alt={image.alt || 'Property photograph'} />
+        <img src={assetUrl(image.url)} alt={image.alt || 'Property photograph'} />
         <figcaption>{image.alt}</figcaption>
       </figure>
       <button
@@ -58,7 +59,7 @@ export default function Lightbox({ images, index, onIndexChange, onClose }) {
             onClick={() => onIndexChange(itemIndex)}
             aria-label={`View photograph ${itemIndex + 1}`}
           >
-            <img src={item.url} alt="" />
+            <img src={assetUrl(item.url)} alt="" />
           </button>
         ))}
       </div>

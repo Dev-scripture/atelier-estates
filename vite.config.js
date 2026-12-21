@@ -1,7 +1,9 @@
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 
-export default defineConfig({
+export default defineConfig(() => ({
+  // GitHub Pages serves project sites from /<repository>/, while local dev is /.
+  base: process.env.GITHUB_PAGES === 'true' ? '/atelier-estates/' : '/',
   plugins: [react()],
   server: {
     port: 5173,
@@ -44,4 +46,4 @@ export default defineConfig({
       },
     },
   },
-});
+}));

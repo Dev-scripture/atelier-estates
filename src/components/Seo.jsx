@@ -1,4 +1,5 @@
 import { useEffect } from 'react';
+import { assetUrl } from '../lib/format.js';
 
 function setMeta(attribute, key, content) {
   if (!content) return;
@@ -30,7 +31,7 @@ export default function Seo({ title, description, image, type = 'website', noind
     setMeta('name', 'robots', noindex ? 'noindex, nofollow' : 'index, follow');
     const canonicalUrl = `${window.location.origin}${window.location.pathname}`;
     setMeta('property', 'og:url', canonicalUrl);
-    const absoluteImage = new URL(image || '/images/og-atelier.jpg', window.location.origin).href;
+    const absoluteImage = new URL(assetUrl(image || '/images/og-atelier.jpg'), window.location.origin).href;
     setMeta('property', 'og:image', absoluteImage);
     setMeta('name', 'twitter:image', absoluteImage);
     let canonical = document.head.querySelector('link[rel="canonical"]');

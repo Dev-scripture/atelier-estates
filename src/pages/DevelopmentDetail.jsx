@@ -5,7 +5,7 @@ import Seo from '../components/Seo.jsx';
 import EnquiryForm from '../components/EnquiryForm.jsx';
 import Reveal from '../components/Reveal.jsx';
 import { api } from '../lib/api.js';
-import { formatPrice } from '../lib/format.js';
+import { assetUrl, formatPrice } from '../lib/format.js';
 
 export default function DevelopmentDetail() {
   const { slug } = useParams();
@@ -59,7 +59,7 @@ export default function DevelopmentDetail() {
         image={development.imageUrl}
       />
       <header className="development-hero">
-        <img src={development.imageUrl} alt={development.name} />
+        <img src={assetUrl(development.imageUrl)} alt={development.name} />
         <span className="development-hero-shade" />
         <div className="container development-hero-content">
           <Link to="/developments" className="text-link text-link-light">

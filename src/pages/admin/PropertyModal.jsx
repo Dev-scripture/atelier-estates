@@ -4,6 +4,7 @@ import { ImagePlus, Plus, Trash2, Upload, X } from 'lucide-react';
 import { api, uploadImages } from '../../lib/api.js';
 import { useToast } from '../../context/ToastContext.jsx';
 import { useLockBody } from '../../lib/useLockBody.js';
+import { assetUrl } from '../../lib/format.js';
 
 const categories = [
   'Luxury Villas',
@@ -286,7 +287,7 @@ export default function PropertyModal({ property, agents, onClose, onSaved }) {
             <div className="admin-image-grid">
               {images.map((url, index) => (
                 <div key={`${url}-${index}`} className="admin-image-item">
-                  <img src={url} alt="" />
+                  <img src={assetUrl(url)} alt="" />
                   <button type="button" onClick={() => setImages((current) => current.filter((_, itemIndex) => itemIndex !== index))} aria-label="Remove image">
                     <Trash2 size={13} />
                   </button>

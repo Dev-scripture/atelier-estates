@@ -2,7 +2,7 @@ import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { ArrowUpRight, Bath, BedDouble, Heart, Maximize, MapPin } from 'lucide-react';
 import { useAuth } from '../context/AuthContext.jsx';
 import { useToast } from '../context/ToastContext.jsx';
-import { formatArea, formatPrice, imageSrcSet, thumb } from '../lib/format.js';
+import { assetUrl, formatArea, formatPrice, imageSrcSet, thumb } from '../lib/format.js';
 
 export default function PropertyCard({ property, variant = 'standard', index }) {
   const { isFavourite, toggleFavourite } = useAuth();
@@ -32,7 +32,7 @@ export default function PropertyCard({ property, variant = 'standard', index }) 
       <div className="property-card-media">
         <Link to={`/properties/${property.slug}`} aria-label={`View ${property.title}`}>
           <img
-            src={thumb(image?.url) || '/images/og-atelier.jpg'}
+            src={thumb(image?.url) || assetUrl('/images/og-atelier.jpg')}
             srcSet={imageSrcSet(image?.url)}
             sizes={variant === 'large' ? '(max-width: 900px) 100vw, 58vw' : '(max-width: 900px) 100vw, 33vw'}
             alt={image?.alt || property.title}

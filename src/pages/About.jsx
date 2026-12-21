@@ -6,7 +6,7 @@ import PageHero from '../components/PageHero.jsx';
 import Reveal from '../components/Reveal.jsx';
 import SectionHeading from '../components/SectionHeading.jsx';
 import { api } from '../lib/api.js';
-import { agentImage } from '../lib/format.js';
+import { agentImage, assetUrl } from '../lib/format.js';
 
 const principles = [
   {
@@ -85,7 +85,7 @@ export default function About() {
       <section className="section about-collage">
         <div className="container about-collage-grid">
           <Reveal variant="image" className="about-collage-large">
-            <img src="/images/editorial/about-detail.webp" alt="A considered architectural interior" loading="lazy" />
+            <img src={assetUrl('/images/editorial/about-detail.webp')} alt="A considered architectural interior" loading="lazy" />
           </Reveal>
           <div className="about-collage-copy">
             <p className="eyebrow">The long view</p>
@@ -110,7 +110,7 @@ export default function About() {
             </div>
           </div>
           <Reveal variant="image" delay={0.1} className="about-collage-small">
-            <img src="/images/editorial/interior-detail.webp" alt="Natural materials and quiet detail" loading="lazy" />
+            <img src={assetUrl('/images/editorial/interior-detail.webp')} alt="Natural materials and quiet detail" loading="lazy" />
           </Reveal>
         </div>
       </section>

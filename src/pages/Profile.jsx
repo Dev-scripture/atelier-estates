@@ -16,7 +16,7 @@ import EmptyState from '../components/EmptyState.jsx';
 import { api } from '../lib/api.js';
 import { useAuth } from '../context/AuthContext.jsx';
 import { useToast } from '../context/ToastContext.jsx';
-import { agentImage, formatDate, formatDateLong, initials, statusLabel, timeLabel } from '../lib/format.js';
+import { agentImage, assetUrl, formatDate, formatDateLong, initials, statusLabel, timeLabel } from '../lib/format.js';
 
 const tabs = [
   ['profile', 'Profile', UserRound],
@@ -377,7 +377,7 @@ export default function Profile() {
                     {viewings.map((viewing) => (
                       <article key={viewing.id} className="viewing-row">
                         <Link to={`/properties/${viewing.property.slug}`} className="viewing-row-image">
-                          <img src={viewing.property.image} alt="" />
+                          <img src={assetUrl(viewing.property.image)} alt="" />
                         </Link>
                         <div className="viewing-row-copy">
                           <span className={`status-dot status-${viewing.status}`}>{statusLabel(viewing.status)}</span>

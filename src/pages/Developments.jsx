@@ -5,7 +5,7 @@ import Seo from '../components/Seo.jsx';
 import PageHero from '../components/PageHero.jsx';
 import Reveal from '../components/Reveal.jsx';
 import { api } from '../lib/api.js';
-import { formatPrice } from '../lib/format.js';
+import { assetUrl, formatPrice } from '../lib/format.js';
 
 export default function Developments() {
   const [developments, setDevelopments] = useState([]);
@@ -46,7 +46,7 @@ export default function Developments() {
             {developments.map((development, index) => (
               <Reveal key={development.id} delay={index * 0.05} className="development-feature">
                 <Link to={`/developments/${development.slug}`} className="development-feature-image">
-                  <img src={development.imageUrl} alt={development.name} loading="lazy" />
+                  <img src={assetUrl(development.imageUrl)} alt={development.name} loading="lazy" />
                   <span className="development-status">{development.completionStatus}</span>
                 </Link>
                 <div className="development-feature-copy">

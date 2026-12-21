@@ -47,18 +47,27 @@ export function timeLabel(value) {
   return date.toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit' });
 }
 
+const baseUrl = import.meta.env.BASE_URL || '/';
+
+export function assetUrl(url) {
+  if (!url) return url;
+  if (/^(https?:)?\/\//.test(url) || url.startsWith('data:') || url.startsWith('blob:')) return url;
+  if (url.startsWith(baseUrl)) return url;
+  return `${baseUrl.replace(/\/$/, '')}${url.startsWith('/') ? url : `/${url}`}`;
+}
+
 function hasThumbnailVariant(url) {
   return Boolean(url && url.startsWith('/images/properties/') && url.endsWith('.webp'));
 }
 
 export function imageSrcSet(url) {
   if (!hasThumbnailVariant(url)) return undefined;
-  return `${url.replace('.webp', '-900.webp')} 900w, ${url} 1600w`;
+  return `${assetUrl(url.replace('.webp', '-900.webp'))} 900w, ${assetUrl(url)} 1600w`;
 }
 
 export function thumb(url) {
-  if (!hasThumbnailVariant(url)) return url;
-  return url.replace('.webp', '-900.webp');
+  if (!hasThumbnailVariant(url)) return assetUrl(url);
+  return assetUrl(url.replace('.webp', '-900.webp'));
 }
 
 export function plural(value, singular, pluralForm = `${singular}s`) {
@@ -66,7 +75,7 @@ export function plural(value, singular, pluralForm = `${singular}s`) {
 }
 
 export function agentImage(agent) {
-  return agent?.avatarUrl || '/images/agents/placeholder.svg';
+  return assetUrl(agent?.avatarUrl || '/images/agents/placeholder.svg');
 }
 
 export function initials(name = '') {

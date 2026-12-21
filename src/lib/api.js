@@ -1,3 +1,5 @@
+import { isDemoMode } from './demoMode.js';
+
 const API_BASE = import.meta.env.VITE_API_URL || '';
 
 export class ApiError extends Error {
@@ -10,6 +12,10 @@ export class ApiError extends Error {
 }
 
 export async function api(path, options = {}) {
+  if (isDemoMode) {
+    const { demoApi } = await import('./demoApi.js');
+    return demoApi(path, options);
+  }
   const { method = 'GET', body, headers = {}, signal } = options;
   const isForm = body instanceof FormData;
   const response = await fetch(`${API_BASE}${path}`, {

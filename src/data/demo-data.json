@@ -1,0 +1,1111 @@
+{
+  "properties": [
+    {
+      "id": 2,
+      "slug": "villa-serenita",
+      "title": "Villa Serenità",
+      "description": "Set above the Mediterranean with an uninterrupted horizon, Villa Serenità is a waterfront residence of uncommon calm. The villa is arranged across three levels, each opening to terraces that step down through mature olive trees to a heated infinity pool.\n\nInteriors by a Milanese studio pair pale limestone with warm oak, hand-finished plaster and floor-to-ceiling glazing. A private lift connects the arrival court to the principal suite, guest wing and a garden-level summer kitchen designed for long evenings above the sea.\n\nThis is a house for gathering — and for disappearing. The port, the principality and the airport are all within easy reach, yet the property itself feels entirely removed.",
+      "address": "Avenue Princesse Grace, Monte Carlo, Monaco",
+      "city": "Monaco",
+      "country": "Monaco",
+      "location": "Monaco, Monaco",
+      "latitude": 43.7442,
+      "longitude": 7.4274,
+      "category": "Waterfront Homes",
+      "listingType": "buy",
+      "price": 24500000,
+      "currency": "USD",
+      "bedrooms": 6,
+      "bathrooms": 7,
+      "areaSqm": 880,
+      "yearBuilt": 2021,
+      "features": [
+        "Infinity pool",
+        "Private lift",
+        "Sea-facing terraces",
+        "Summer kitchen",
+        "Guest wing",
+        "Two-car garage"
+      ],
+      "amenities": [
+        "Heated pool",
+        "Spa",
+        "Wine room",
+        "Staff apartment",
+        "Security system",
+        "Landscaped gardens"
+      ],
+      "status": "approved",
+      "featured": true,
+      "signature": true,
+      "agent": {
+        "id": 6,
+        "name": "Rafael Ventura",
+        "title": "Director, Mediterranean & Waterfront",
+        "email": "rafael@atelierestates.com",
+        "phone": "+377 97 70 28 40",
+        "avatarUrl": "/images/agents/rafael-ventura.webp",
+        "specialization": "Monaco, Côte d’Azur & Waterfront Residences"
+      },
+      "submittedBy": 2,
+      "rejectionReason": null,
+      "createdAt": "2026-12-21 00:14:08",
+      "updatedAt": "2026-12-21 00:14:08",
+      "publishedAt": "2026-12-21T00:14:08.746Z",
+      "images": [
+        {
+          "url": "/images/properties/villa-serenita/01.webp",
+          "alt": "Villa Serenità above the Mediterranean"
+        },
+        {
+          "url": "/images/properties/villa-serenita/02.webp",
+          "alt": "Kitchen with warm oak and pale stone"
+        },
+        {
+          "url": "/images/properties/villa-serenita/03.webp",
+          "alt": "Living room with limestone floors and sea views"
+        },
+        {
+          "url": "/images/properties/villa-serenita/04.webp",
+          "alt": "Infinity pool terrace overlooking the sea"
+        },
+        {
+          "url": "/images/properties/villa-serenita/05.webp",
+          "alt": "Principal suite with private terrace"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "slug": "glass-pavilion",
+      "title": "The Glass Pavilion",
+      "description": "A modernist pavilion set on six private acres above the Hudson, this house was designed as a frame for the landscape. Structural glass walls dissolve the boundary between interior and meadow, while deep cantilevered roofs provide shade and a sense of shelter.\n\nThe main volume contains a double-height living room, a library and a kitchen finished in pale stone and blackened steel. A separate guest pavilion, a studio and a pool house complete the composition. Every principal room faces west toward the river and the evening light.\n\nFor collectors of architecture, this is a rare opportunity to acquire a house that has been published internationally and maintained with exceptional care.",
+      "address": "Old Albany Post Road, Rhinebeck, New York",
+      "city": "New York",
+      "country": "United States",
+      "location": "New York, United States",
+      "latitude": 41.927,
+      "longitude": -73.912,
+      "category": "Contemporary Houses",
+      "listingType": "buy",
+      "price": 16200000,
+      "currency": "USD",
+      "bedrooms": 5,
+      "bathrooms": 6,
+      "areaSqm": 680,
+      "yearBuilt": 2016,
+      "features": [
+        "Structural glass walls",
+        "Guest pavilion",
+        "Heated pool",
+        "Private studio",
+        "Six-acre site",
+        "River views"
+      ],
+      "amenities": [
+        "Pool house",
+        "Outdoor kitchen",
+        "Geothermal heating",
+        "Smart lighting",
+        "EV charging",
+        "Walking trails"
+      ],
+      "status": "approved",
+      "featured": true,
+      "signature": true,
+      "agent": {
+        "id": 4,
+        "name": "Julian Hart",
+        "title": "Director, Architectural Collections",
+        "email": "julian@atelierestates.com",
+        "phone": "+1 212 555 0188",
+        "avatarUrl": "/images/agents/julian-hart.webp",
+        "specialization": "Architectural Houses & Penthouse Living"
+      },
+      "submittedBy": 2,
+      "rejectionReason": null,
+      "createdAt": "2026-12-21 00:14:08",
+      "updatedAt": "2026-12-21 00:14:08",
+      "publishedAt": "2026-12-21T00:14:08.747Z",
+      "images": [
+        {
+          "url": "/images/properties/glass-pavilion/01.webp",
+          "alt": "Glass pavilion in the Hudson Valley meadow"
+        },
+        {
+          "url": "/images/properties/glass-pavilion/02.webp",
+          "alt": "Garden elevation of the glass pavilion"
+        },
+        {
+          "url": "/images/properties/glass-pavilion/03.webp",
+          "alt": "Double-height living room framed by glass"
+        },
+        {
+          "url": "/images/properties/glass-pavilion/04.webp",
+          "alt": "Heated pool beside the guest pavilion"
+        },
+        {
+          "url": "/images/properties/glass-pavilion/05.webp",
+          "alt": "Kitchen in pale stone and blackened steel"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "slug": "aurelia-penthouse",
+      "title": "Aurelia Penthouse",
+      "description": "Occupying the upper two floors of one of Dubai Marina’s most considered residential towers, Aurelia is a penthouse of generous volume and measured luxury. A private arrival lobby opens to a 14-metre living room with framed views of the Gulf, the Palm and the city beyond.\n\nThe interior palette is deliberately restrained: honed travertine, smoked oak, brushed bronze and linen. A sculptural stair leads to a roof terrace with a plunge pool, shaded dining and an outdoor kitchen. The principal suite occupies its own wing, with a dressing room and a bathroom finished in book-matched stone.\n\nResidents have access to the tower’s wellness floor, concierge and secure parking, with the restaurants and galleries of the marina below.",
+      "address": "Marina Gate 1, Dubai Marina, Dubai",
+      "city": "Dubai",
+      "country": "United Arab Emirates",
+      "location": "Dubai, United Arab Emirates",
+      "latitude": 25.0805,
+      "longitude": 55.1403,
+      "category": "Penthouses",
+      "listingType": "buy",
+      "price": 9850000,
+      "currency": "USD",
+      "bedrooms": 4,
+      "bathrooms": 5,
+      "areaSqm": 420,
+      "yearBuilt": 2022,
+      "features": [
+        "Private roof terrace",
+        "Plunge pool",
+        "Private lift lobby",
+        "Panoramic sea views",
+        "Two parking bays",
+        "Smart home"
+      ],
+      "amenities": [
+        "Concierge",
+        "Wellness floor",
+        "Residents’ pool",
+        "Gymnasium",
+        "Cinema",
+        "24-hour security"
+      ],
+      "status": "approved",
+      "featured": true,
+      "signature": true,
+      "agent": {
+        "id": 8,
+        "name": "Marcus Thorne",
+        "title": "Head of Developments",
+        "email": "marcus@atelierestates.com",
+        "phone": "+971 4 555 0190",
+        "avatarUrl": "/images/agents/marcus-thorne.webp",
+        "specialization": "New Developments & Investment Advisory"
+      },
+      "submittedBy": 2,
+      "rejectionReason": null,
+      "createdAt": "2026-12-21 00:14:08",
+      "updatedAt": "2026-12-21 00:14:08",
+      "publishedAt": "2026-12-21T00:14:08.747Z",
+      "images": [
+        {
+          "url": "/images/properties/aurelia-penthouse/01.webp",
+          "alt": "Aurelia Penthouse in the Dubai Marina skyline"
+        },
+        {
+          "url": "/images/properties/aurelia-penthouse/02.webp",
+          "alt": "Principal bathroom in honed travertine"
+        },
+        {
+          "url": "/images/properties/aurelia-penthouse/03.webp",
+          "alt": "Living room with Gulf and Palm views"
+        },
+        {
+          "url": "/images/properties/aurelia-penthouse/04.webp",
+          "alt": "Principal bedroom suite"
+        },
+        {
+          "url": "/images/properties/aurelia-penthouse/05.webp",
+          "alt": "Second reception room and terrace"
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "slug": "meridian-house",
+      "title": "The Meridian House",
+      "description": "A rare Belgravia townhouse reimagined by a celebrated London architectural practice, The Meridian House is a study in quiet proportion and light. Behind a restrained stucco façade, a sequence of formal and private rooms unfolds around a planted courtyard, with a lower level given over to a spa, wine room and staff accommodation.\n\nThe principal reception rooms retain their original ceiling heights and joinery, while a new rear extension opens entirely to the garden through bronze-framed glass. The result is a house that feels both historically grounded and completely at ease with contemporary life.\n\nLocated moments from Eaton Square and the boutiques of Elizabeth Street, this is a residence for someone who values discretion as much as address.",
+      "address": "12 Eaton Mews North, Belgravia, London SW1X",
+      "city": "London",
+      "country": "United Kingdom",
+      "location": "London, United Kingdom",
+      "latitude": 51.4975,
+      "longitude": -0.154,
+      "category": "Luxury Villas",
+      "listingType": "buy",
+      "price": 18750000,
+      "currency": "USD",
+      "bedrooms": 5,
+      "bathrooms": 6,
+      "areaSqm": 720,
+      "yearBuilt": 2019,
+      "features": [
+        "Private courtyard garden",
+        "Wine cellar",
+        "Staff quarters",
+        "Passenger lift",
+        "Smart home system",
+        "Secure off-street parking"
+      ],
+      "amenities": [
+        "Spa & steam room",
+        "Gymnasium",
+        "Concierge",
+        "Cinema room",
+        "Air conditioning",
+        "Gated entrance"
+      ],
+      "status": "approved",
+      "featured": true,
+      "signature": false,
+      "agent": {
+        "id": 3,
+        "name": "Isabella Moreau",
+        "title": "Senior Partner, Prime Central London",
+        "email": "isabella@atelierestates.com",
+        "phone": "+44 20 7946 0182",
+        "avatarUrl": "/images/agents/isabella-moreau.webp",
+        "specialization": "Prime Central London & Country Estates"
+      },
+      "submittedBy": 2,
+      "rejectionReason": null,
+      "createdAt": "2026-12-21 00:14:08",
+      "updatedAt": "2026-12-21 00:14:08",
+      "publishedAt": "2026-12-21T00:14:08.744Z",
+      "images": [
+        {
+          "url": "/images/properties/meridian-house/01.webp",
+          "alt": "Stucco façade of The Meridian House in Belgravia"
+        },
+        {
+          "url": "/images/properties/meridian-house/02.webp",
+          "alt": "Formal living room with original cornice and garden doors"
+        },
+        {
+          "url": "/images/properties/meridian-house/03.webp",
+          "alt": "Second reception room with garden outlook"
+        },
+        {
+          "url": "/images/properties/meridian-house/04.webp",
+          "alt": "Principal bedroom with tall windows and soft linen"
+        },
+        {
+          "url": "/images/properties/meridian-house/05.webp",
+          "alt": "Garden room opening to the planted courtyard"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "slug": "skyline-residence",
+      "title": "The Skyline Residence",
+      "description": "A full-floor residence high above Manhattan, with views that move from the Hudson to Central Park and the Atlantic beyond. The apartment was reconfigured by an architect known for museum interiors, creating a sequence of calm, light-filled rooms with exceptional art walls.\n\nA 12-metre living and dining room anchors the plan, supported by a separate library, a chef’s kitchen and a primary suite with two dressing rooms. The finishes are quiet and exacting: white oak floors, honed marble, custom bronze hardware and motorised linen shades.\n\nThe building offers white-glove service, a private fitness suite and direct access to the park. Offered furnished or unfurnished for a minimum twelve-month term.",
+      "address": "432 Park Avenue, Manhattan, New York",
+      "city": "New York",
+      "country": "United States",
+      "location": "New York, United States",
+      "latitude": 40.7616,
+      "longitude": -73.9712,
+      "category": "Modern Apartments",
+      "listingType": "rent",
+      "price": 28000,
+      "currency": "USD",
+      "bedrooms": 3,
+      "bathrooms": 3.5,
+      "areaSqm": 320,
+      "yearBuilt": 2018,
+      "features": [
+        "Full-floor residence",
+        "Park and river views",
+        "Private elevator landing",
+        "Library",
+        "Two dressing rooms",
+        "Furnished option"
+      ],
+      "amenities": [
+        "24-hour doorman",
+        "Concierge",
+        "Fitness centre",
+        "Residents’ lounge",
+        "Storage",
+        "Valet parking"
+      ],
+      "status": "approved",
+      "featured": true,
+      "signature": false,
+      "agent": {
+        "id": 4,
+        "name": "Julian Hart",
+        "title": "Director, Architectural Collections",
+        "email": "julian@atelierestates.com",
+        "phone": "+1 212 555 0188",
+        "avatarUrl": "/images/agents/julian-hart.webp",
+        "specialization": "Architectural Houses & Penthouse Living"
+      },
+      "submittedBy": 2,
+      "rejectionReason": null,
+      "createdAt": "2026-12-21 00:14:08",
+      "updatedAt": "2026-12-21 00:14:08",
+      "publishedAt": "2026-12-21T00:14:08.747Z",
+      "images": [
+        {
+          "url": "/images/properties/skyline-residence/01.webp",
+          "alt": "The Skyline Residence on Park Avenue"
+        },
+        {
+          "url": "/images/properties/skyline-residence/02.webp",
+          "alt": "Living room above Manhattan with park views"
+        },
+        {
+          "url": "/images/properties/skyline-residence/03.webp",
+          "alt": "Second reception room with custom joinery"
+        },
+        {
+          "url": "/images/properties/skyline-residence/04.webp",
+          "alt": "Primary bedroom suite"
+        },
+        {
+          "url": "/images/properties/skyline-residence/05.webp",
+          "alt": "Guest bedroom suite"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "slug": "ikoyi-house",
+      "title": "Ikoyi House",
+      "description": "A new house on one of Ikoyi’s most established roads, designed around a shaded courtyard and a mature garden. The architecture responds to the climate: deep overhangs, cross ventilation, screened terraces and a palette of warm concrete, timber and stone.\n\nThe ground floor is arranged for entertaining, with a double-height living room, a dining room for twelve and a kitchen with a separate service kitchen. Five bedroom suites occupy the upper floors, including a principal suite with a private terrace and outdoor shower.\n\nA pool, a summer pavilion and a self-contained guest apartment complete the property. It is a house of real quality in a market where genuine architectural care remains rare.",
+      "address": "Bourdillon Road, Ikoyi, Lagos",
+      "city": "Lagos",
+      "country": "Nigeria",
+      "location": "Lagos, Nigeria",
+      "latitude": 6.4491,
+      "longitude": 3.4354,
+      "category": "Contemporary Houses",
+      "listingType": "buy",
+      "price": 3850000,
+      "currency": "USD",
+      "bedrooms": 5,
+      "bathrooms": 6,
+      "areaSqm": 620,
+      "yearBuilt": 2023,
+      "features": [
+        "Courtyard house",
+        "Private pool",
+        "Guest apartment",
+        "Outdoor shower",
+        "Service kitchen",
+        "Mature garden"
+      ],
+      "amenities": [
+        "Summer pavilion",
+        "Solar backup",
+        "Borehole",
+        "Gym",
+        "Staff quarters",
+        "CCTV"
+      ],
+      "status": "approved",
+      "featured": true,
+      "signature": false,
+      "agent": {
+        "id": 5,
+        "name": "Amara Okafor",
+        "title": "Partner, Africa & International",
+        "email": "amara@atelierestates.com",
+        "phone": "+234 1 460 2280",
+        "avatarUrl": "/images/agents/amara-okafor.webp",
+        "specialization": "Lagos, Abuja & West African Prime"
+      },
+      "submittedBy": 2,
+      "rejectionReason": null,
+      "createdAt": "2026-12-21 00:14:08",
+      "updatedAt": "2026-12-21 00:14:08",
+      "publishedAt": "2026-12-21T00:14:08.747Z",
+      "images": [
+        {
+          "url": "/images/properties/ikoyi-house/01.webp",
+          "alt": "Ikoyi House with its shaded courtyard"
+        },
+        {
+          "url": "/images/properties/ikoyi-house/02.webp",
+          "alt": "Kitchen with separate service kitchen"
+        },
+        {
+          "url": "/images/properties/ikoyi-house/03.webp",
+          "alt": "Principal bedroom with private terrace"
+        },
+        {
+          "url": "/images/properties/ikoyi-house/04.webp",
+          "alt": "Double-height living room"
+        },
+        {
+          "url": "/images/properties/ikoyi-house/05.webp",
+          "alt": "Garden living room and pool"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "slug": "emerald-crest",
+      "title": "Emerald Crest",
+      "description": "A private estate in Bishopscourt, set against the eastern slopes of Table Mountain. Emerald Crest is approached through a tree-lined drive, arriving at a house that opens to a broad lawn, a mountain backdrop and a garden designed by a leading Cape landscape studio.\n\nThe architecture is contemporary but grounded, with thick walls, deep eaves and a palette of stone, oak and lime plaster. Living spaces flow to a covered terrace and a 25-metre pool. A separate cottage, a studio and a staff suite allow the property to work for a large family or for quiet retreat.\n\nWater rights, solar power and a borehole make the estate largely self-sufficient. It is a rare combination of privacy, scale and natural beauty within twenty minutes of the city centre.",
+      "address": "Bishopscourt Drive, Cape Town",
+      "city": "Cape Town",
+      "country": "South Africa",
+      "location": "Cape Town, South Africa",
+      "latitude": -33.9881,
+      "longitude": 18.4452,
+      "category": "Luxury Estates",
+      "listingType": "buy",
+      "price": 7900000,
+      "currency": "USD",
+      "bedrooms": 6,
+      "bathrooms": 7,
+      "areaSqm": 950,
+      "yearBuilt": 2017,
+      "features": [
+        "Private estate",
+        "Mountain views",
+        "25-metre pool",
+        "Separate cottage",
+        "Studio",
+        "Solar and borehole"
+      ],
+      "amenities": [
+        "Staff suite",
+        "Tennis court",
+        "Vegetable garden",
+        "Wine cellar",
+        "Underfloor heating",
+        "Security"
+      ],
+      "status": "approved",
+      "featured": false,
+      "signature": true,
+      "agent": {
+        "id": 7,
+        "name": "Eleanor Vance",
+        "title": "Senior Advisor, Cape Town & Coastal",
+        "email": "eleanor@atelierestates.com",
+        "phone": "+27 21 555 0144",
+        "avatarUrl": "/images/agents/eleanor-vance.webp",
+        "specialization": "Cape Coastal & Winelands Estates"
+      },
+      "submittedBy": 2,
+      "rejectionReason": null,
+      "createdAt": "2026-12-21 00:14:08",
+      "updatedAt": "2026-12-21 00:14:08",
+      "publishedAt": "2026-12-21T00:14:08.747Z",
+      "images": [
+        {
+          "url": "/images/properties/emerald-crest/01.webp",
+          "alt": "Emerald Crest against the slopes of Table Mountain"
+        },
+        {
+          "url": "/images/properties/emerald-crest/02.webp",
+          "alt": "Garden elevation opening to the lawn"
+        },
+        {
+          "url": "/images/properties/emerald-crest/03.webp",
+          "alt": "Pool terrace at Emerald Crest"
+        },
+        {
+          "url": "/images/properties/emerald-crest/04.webp",
+          "alt": "Living room with mountain views"
+        },
+        {
+          "url": "/images/properties/emerald-crest/05.webp",
+          "alt": "Second reception room"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "slug": "casa-lume",
+      "title": "Casa Lume",
+      "description": "A beachfront villa on the Palm, Casa Lume was conceived around the movement of the sun. Deep terraces, sliding screens and a central water court temper the light, while the principal rooms open directly to a private stretch of sand.\n\nThe house is finished in a warm palette of limewash, teak and natural stone. A double-height entrance hall leads to a living room, dining room and kitchen that flow as one, with a separate majlis and guest suite. Upstairs, four bedroom suites face the sea.\n\nThe garden is mature and quietly lush, with a 20-metre pool, a shaded lounge and direct beach access. It is a family house in the best sense: generous, private and entirely at ease with its setting.",
+      "address": "Frond K, Palm Jumeirah, Dubai",
+      "city": "Dubai",
+      "country": "United Arab Emirates",
+      "location": "Dubai, United Arab Emirates",
+      "latitude": 25.1124,
+      "longitude": 55.1391,
+      "category": "Luxury Villas",
+      "listingType": "buy",
+      "price": 14200000,
+      "currency": "USD",
+      "bedrooms": 5,
+      "bathrooms": 6,
+      "areaSqm": 650,
+      "yearBuilt": 2020,
+      "features": [
+        "Private beach",
+        "20-metre pool",
+        "Majlis",
+        "Guest suite",
+        "Landscaped garden",
+        "Staff accommodation"
+      ],
+      "amenities": [
+        "Beach access",
+        "Outdoor cinema",
+        "BBQ terrace",
+        "Gym",
+        "Smart home",
+        "Gated community"
+      ],
+      "status": "approved",
+      "featured": false,
+      "signature": false,
+      "agent": {
+        "id": 8,
+        "name": "Marcus Thorne",
+        "title": "Head of Developments",
+        "email": "marcus@atelierestates.com",
+        "phone": "+971 4 555 0190",
+        "avatarUrl": "/images/agents/marcus-thorne.webp",
+        "specialization": "New Developments & Investment Advisory"
+      },
+      "submittedBy": 2,
+      "rejectionReason": null,
+      "createdAt": "2026-12-21 00:14:08",
+      "updatedAt": "2026-12-21 00:14:08",
+      "publishedAt": "2026-12-21T00:14:08.747Z",
+      "images": [
+        {
+          "url": "/images/properties/casa-lume/01.webp",
+          "alt": "Beachfront façade of Casa Lume on the Palm"
+        },
+        {
+          "url": "/images/properties/casa-lume/02.webp",
+          "alt": "Garden and pool terrace at Casa Lume"
+        },
+        {
+          "url": "/images/properties/casa-lume/03.webp",
+          "alt": "Principal bathroom in warm natural stone"
+        },
+        {
+          "url": "/images/properties/casa-lume/04.webp",
+          "alt": "Principal bedroom facing the sea"
+        },
+        {
+          "url": "/images/properties/casa-lume/05.webp",
+          "alt": "Living room opening to the terrace"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "slug": "maison-rive",
+      "title": "Maison Rive",
+      "description": "On the Île Saint-Louis, in a seventeenth-century building overlooking the Seine, Maison Rive is an apartment of rare atmosphere. The current owners worked with a heritage architect to restore the original beams, parquet and stone fireplaces while introducing a calm, contemporary kitchen and bathrooms.\n\nThe plan offers a double reception facing the water, a library, three bedroom suites and a small study. Tall windows bring in the changing light of the river and the sound of the city at a gentle distance. A cellar and a secure parking space are included.\n\nThis is not a large apartment by international standards. It is, however, an exceptional one: a piece of Paris with genuine provenance and a view that cannot be reproduced.",
+      "address": "18 Quai de Béthune, Île Saint-Louis, Paris",
+      "city": "Paris",
+      "country": "France",
+      "location": "Paris, France",
+      "latitude": 48.8503,
+      "longitude": 2.3572,
+      "category": "Modern Apartments",
+      "listingType": "buy",
+      "price": 6400000,
+      "currency": "USD",
+      "bedrooms": 3,
+      "bathrooms": 3,
+      "areaSqm": 210,
+      "yearBuilt": 1925,
+      "features": [
+        "Seine-facing reception",
+        "Original parquet",
+        "Stone fireplaces",
+        "Library",
+        "Cellar",
+        "Secure parking"
+      ],
+      "amenities": [
+        "Lift",
+        "Concierge",
+        "Heritage restoration",
+        "Air conditioning",
+        "Wine cellar",
+        "Storage"
+      ],
+      "status": "approved",
+      "featured": false,
+      "signature": false,
+      "agent": {
+        "id": 3,
+        "name": "Isabella Moreau",
+        "title": "Senior Partner, Prime Central London",
+        "email": "isabella@atelierestates.com",
+        "phone": "+44 20 7946 0182",
+        "avatarUrl": "/images/agents/isabella-moreau.webp",
+        "specialization": "Prime Central London & Country Estates"
+      },
+      "submittedBy": 2,
+      "rejectionReason": null,
+      "createdAt": "2026-12-21 00:14:08",
+      "updatedAt": "2026-12-21 00:14:08",
+      "publishedAt": "2026-12-21T00:14:08.747Z",
+      "images": [
+        {
+          "url": "/images/properties/maison-rive/01.webp",
+          "alt": "Study with restored beams at Maison Rive"
+        },
+        {
+          "url": "/images/properties/maison-rive/02.webp",
+          "alt": "Living room with original parquet and fireplace"
+        },
+        {
+          "url": "/images/properties/maison-rive/03.webp",
+          "alt": "Bedroom suite overlooking the river"
+        },
+        {
+          "url": "/images/properties/maison-rive/04.webp",
+          "alt": "Kitchen in pale stone and oak"
+        },
+        {
+          "url": "/images/properties/maison-rive/05.webp",
+          "alt": "Second bedroom suite"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "slug": "asokoro-villa",
+      "title": "Asokoro Villa",
+      "description": "In the green, diplomatic quarter of Asokoro, this villa offers calm and privacy within easy reach of the city’s institutions. The house is arranged around a central hall, with formal and family living rooms opening to a terrace and a walled garden.\n\nFive bedroom suites are generous without being ostentatious, and the finishes are restrained: pale stone, timber, warm white walls and bespoke joinery. A separate guest wing, a staff block and a secure garage court make the property practical for a family with a full household.\n\nThe garden is mature and beautifully maintained, with a pool, a shaded dining pavilion and space for children to disappear into. A rare turnkey house in one of Abuja’s most desirable addresses.",
+      "address": "Yakubu Gowon Crescent, Asokoro, Abuja",
+      "city": "Abuja",
+      "country": "Nigeria",
+      "location": "Abuja, Nigeria",
+      "latitude": 9.0333,
+      "longitude": 7.525,
+      "category": "Luxury Villas",
+      "listingType": "buy",
+      "price": 2950000,
+      "currency": "USD",
+      "bedrooms": 5,
+      "bathrooms": 5,
+      "areaSqm": 540,
+      "yearBuilt": 2022,
+      "features": [
+        "Walled garden",
+        "Guest wing",
+        "Staff block",
+        "Secure garage court",
+        "Pool pavilion",
+        "Bespoke joinery"
+      ],
+      "amenities": [
+        "Swimming pool",
+        "Generator house",
+        "Borehole",
+        "Security post",
+        "Gym",
+        "Outdoor dining"
+      ],
+      "status": "approved",
+      "featured": false,
+      "signature": false,
+      "agent": {
+        "id": 5,
+        "name": "Amara Okafor",
+        "title": "Partner, Africa & International",
+        "email": "amara@atelierestates.com",
+        "phone": "+234 1 460 2280",
+        "avatarUrl": "/images/agents/amara-okafor.webp",
+        "specialization": "Lagos, Abuja & West African Prime"
+      },
+      "submittedBy": 2,
+      "rejectionReason": null,
+      "createdAt": "2026-12-21 00:14:08",
+      "updatedAt": "2026-12-21 00:14:08",
+      "publishedAt": "2026-12-21T00:14:08.747Z",
+      "images": [
+        {
+          "url": "/images/properties/asokoro-villa/01.webp",
+          "alt": "Asokoro Villa behind its walled garden"
+        },
+        {
+          "url": "/images/properties/asokoro-villa/02.webp",
+          "alt": "Formal garden elevation"
+        },
+        {
+          "url": "/images/properties/asokoro-villa/03.webp",
+          "alt": "Pool and garden pavilion"
+        },
+        {
+          "url": "/images/properties/asokoro-villa/04.webp",
+          "alt": "Principal bedroom suite"
+        },
+        {
+          "url": "/images/properties/asokoro-villa/05.webp",
+          "alt": "Family living room opening to the terrace"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "slug": "waterhouse",
+      "title": "The Waterhouse",
+      "description": "At the edge of the V&A Waterfront, with Table Mountain behind and the harbour in front, The Waterhouse is a residence shaped by its view. The living floor is almost entirely glass, opening to a terrace that seems to float above the water.\n\nFour bedroom suites are arranged for privacy, each with a view and a generous bathroom. A media room, a study and a guest suite complete the interior. The palette is cool and marine: pale oak, linen, stone and brushed stainless steel.\n\nThe apartment includes two parking bays, a storage room and access to the estate’s pool and gym. It is a lock-up-and-leave home of unusual quality, within walking distance of the city’s best restaurants and galleries.",
+      "address": "Marina Residential Estate, V&A Waterfront, Cape Town",
+      "city": "Cape Town",
+      "country": "South Africa",
+      "location": "Cape Town, South Africa",
+      "latitude": -33.9046,
+      "longitude": 18.4197,
+      "category": "Waterfront Homes",
+      "listingType": "buy",
+      "price": 5600000,
+      "currency": "USD",
+      "bedrooms": 4,
+      "bathrooms": 4,
+      "areaSqm": 380,
+      "yearBuilt": 2021,
+      "features": [
+        "Harbour views",
+        "Glass living floor",
+        "Terrace",
+        "Media room",
+        "Two parking bays",
+        "Storage"
+      ],
+      "amenities": [
+        "Estate pool",
+        "Gym",
+        "Concierge",
+        "Security",
+        "Lift",
+        "Walk to waterfront"
+      ],
+      "status": "approved",
+      "featured": false,
+      "signature": false,
+      "agent": {
+        "id": 7,
+        "name": "Eleanor Vance",
+        "title": "Senior Advisor, Cape Town & Coastal",
+        "email": "eleanor@atelierestates.com",
+        "phone": "+27 21 555 0144",
+        "avatarUrl": "/images/agents/eleanor-vance.webp",
+        "specialization": "Cape Coastal & Winelands Estates"
+      },
+      "submittedBy": 2,
+      "rejectionReason": null,
+      "createdAt": "2026-12-21 00:14:08",
+      "updatedAt": "2026-12-21 00:14:08",
+      "publishedAt": "2026-12-21T00:14:08.748Z",
+      "images": [
+        {
+          "url": "/images/properties/waterhouse/01.webp",
+          "alt": "The Waterhouse above the V&A Waterfront"
+        },
+        {
+          "url": "/images/properties/waterhouse/02.webp",
+          "alt": "Waterfront elevation and terrace"
+        },
+        {
+          "url": "/images/properties/waterhouse/03.webp",
+          "alt": "Bedroom suite facing the water"
+        },
+        {
+          "url": "/images/properties/waterhouse/04.webp",
+          "alt": "Garden elevation at the water’s edge"
+        },
+        {
+          "url": "/images/properties/waterhouse/05.webp",
+          "alt": "Kitchen with marine palette"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "slug": "atelier-loft",
+      "title": "Atelier Loft",
+      "description": "A former furniture workshop in Shoreditch, converted into a generous two-bedroom loft with a separate studio. The space retains its industrial bones — exposed steel, brick, tall windows — while adding a warm, liveable layer of oak, linen and stone.\n\nThe main floor is open, with a kitchen at one end, a dining table for eight and a living area arranged around a wood-burning stove. Two bedrooms and two bathrooms sit behind a pivoting oak screen. A self-contained studio on the lower level is currently used as a design office.\n\nAvailable furnished for twelve months or longer. A rare rental in a building with genuine character, moments from the restaurants and galleries of the East End.",
+      "address": "Perseverance Works, Shoreditch, London",
+      "city": "London",
+      "country": "United Kingdom",
+      "location": "London, United Kingdom",
+      "latitude": 51.5244,
+      "longitude": -0.0782,
+      "category": "Modern Apartments",
+      "listingType": "rent",
+      "price": 9500,
+      "currency": "USD",
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "areaSqm": 165,
+      "yearBuilt": 2016,
+      "features": [
+        "Converted warehouse",
+        "Separate studio",
+        "Wood-burning stove",
+        "Pivoting oak screen",
+        "Furnished",
+        "Tall windows"
+      ],
+      "amenities": [
+        "Lift",
+        "Secure entry",
+        "Bike storage",
+        "Underfloor heating",
+        "Fibre broadband",
+        "Roof terrace access"
+      ],
+      "status": "approved",
+      "featured": false,
+      "signature": false,
+      "agent": {
+        "id": 3,
+        "name": "Isabella Moreau",
+        "title": "Senior Partner, Prime Central London",
+        "email": "isabella@atelierestates.com",
+        "phone": "+44 20 7946 0182",
+        "avatarUrl": "/images/agents/isabella-moreau.webp",
+        "specialization": "Prime Central London & Country Estates"
+      },
+      "submittedBy": 2,
+      "rejectionReason": null,
+      "createdAt": "2026-12-21 00:14:08",
+      "updatedAt": "2026-12-21 00:14:08",
+      "publishedAt": "2026-12-21T00:14:08.748Z",
+      "images": [
+        {
+          "url": "/images/properties/atelier-loft/01.webp",
+          "alt": "Atelier Loft in a former Shoreditch workshop"
+        },
+        {
+          "url": "/images/properties/atelier-loft/02.webp",
+          "alt": "Studio and workspace on the lower level"
+        },
+        {
+          "url": "/images/properties/atelier-loft/03.webp",
+          "alt": "Second studio view with original steel windows"
+        },
+        {
+          "url": "/images/properties/atelier-loft/04.webp",
+          "alt": "Open living space with original steel windows"
+        },
+        {
+          "url": "/images/properties/atelier-loft/05.webp",
+          "alt": "Kitchen and dining area"
+        }
+      ]
+    }
+  ],
+  "locations": [
+    {
+      "id": 1,
+      "slug": "london",
+      "name": "London",
+      "country": "United Kingdom",
+      "imageUrl": "/images/locations/london.webp",
+      "description": "Historic squares, contemporary architecture and the world’s most established addresses.",
+      "propertyCount": 2
+    },
+    {
+      "id": 2,
+      "slug": "dubai",
+      "name": "Dubai",
+      "country": "United Arab Emirates",
+      "imageUrl": "/images/locations/dubai.webp",
+      "description": "Waterfront living and skyline residences at the edge of the Gulf.",
+      "propertyCount": 2
+    },
+    {
+      "id": 3,
+      "slug": "new-york",
+      "name": "New York",
+      "country": "United States",
+      "imageUrl": "/images/locations/new-york.webp",
+      "description": "Vertical living, cultural energy and rare park-side addresses.",
+      "propertyCount": 2
+    },
+    {
+      "id": 4,
+      "slug": "paris",
+      "name": "Paris",
+      "country": "France",
+      "imageUrl": "/images/locations/paris.webp",
+      "description": "Haussmann elegance and quietly exceptional apartments on the Seine.",
+      "propertyCount": 1
+    },
+    {
+      "id": 5,
+      "slug": "lagos",
+      "name": "Lagos",
+      "country": "Nigeria",
+      "imageUrl": "/images/locations/lagos.webp",
+      "description": "A new generation of waterfront homes on the Lagos Lagoon.",
+      "propertyCount": 1
+    },
+    {
+      "id": 6,
+      "slug": "abuja",
+      "name": "Abuja",
+      "country": "Nigeria",
+      "imageUrl": "/images/locations/abuja.webp",
+      "description": "Calm, green streets and diplomatic residences in Nigeria’s capital.",
+      "propertyCount": 1
+    },
+    {
+      "id": 7,
+      "slug": "cape-town",
+      "name": "Cape Town",
+      "country": "South Africa",
+      "imageUrl": "/images/locations/cape-town.webp",
+      "description": "Mountain, ocean and architectural living at Africa’s southern edge.",
+      "propertyCount": 2
+    },
+    {
+      "id": 8,
+      "slug": "monaco",
+      "name": "Monaco",
+      "country": "Monaco",
+      "imageUrl": "/images/locations/monaco.webp",
+      "description": "A finite address of extraordinary consequence on the Côte d’Azur.",
+      "propertyCount": 1
+    }
+  ],
+  "agents": [
+    {
+      "id": 3,
+      "name": "Isabella Moreau",
+      "title": "Senior Partner, Prime Central London",
+      "email": "isabella@atelierestates.com",
+      "phone": "+44 20 7946 0182",
+      "avatarUrl": "/images/agents/isabella-moreau.webp",
+      "bio": "Isabella has spent eighteen years representing exceptional townhouses, garden squares and private country estates. She is known for a discreet, research-led approach and for matching architecture with the people who will care for it.",
+      "specialization": "Prime Central London & Country Estates",
+      "location": "London",
+      "propertyCount": 3
+    },
+    {
+      "id": 4,
+      "name": "Julian Hart",
+      "title": "Director, Architectural Collections",
+      "email": "julian@atelierestates.com",
+      "phone": "+1 212 555 0188",
+      "avatarUrl": "/images/agents/julian-hart.webp",
+      "bio": "Julian works with architects, collectors and private clients across New York and the Hudson Valley. His practice is built on a deep knowledge of twentieth-century architecture and a belief that the best homes are never simply listed — they are understood.",
+      "specialization": "Architectural Houses & Penthouse Living",
+      "location": "New York",
+      "propertyCount": 2
+    },
+    {
+      "id": 5,
+      "name": "Amara Okafor",
+      "title": "Partner, Africa & International",
+      "email": "amara@atelierestates.com",
+      "phone": "+234 1 460 2280",
+      "avatarUrl": "/images/agents/amara-okafor.webp",
+      "bio": "Amara advises families, developers and international investors on prime residential property across West Africa. She brings a precise understanding of title, design and long-term value to every instruction.",
+      "specialization": "Lagos, Abuja & West African Prime",
+      "location": "Lagos",
+      "propertyCount": 2
+    },
+    {
+      "id": 6,
+      "name": "Rafael Ventura",
+      "title": "Director, Mediterranean & Waterfront",
+      "email": "rafael@atelierestates.com",
+      "phone": "+377 97 70 28 40",
+      "avatarUrl": "/images/agents/rafael-ventura.webp",
+      "bio": "Rafael represents waterfront villas and residences along the Mediterranean coast. Fluent in French, Italian and Spanish, he works closely with private offices and families seeking a rare address with enduring provenance.",
+      "specialization": "Monaco, Côte d’Azur & Waterfront Residences",
+      "location": "Monaco",
+      "propertyCount": 1
+    },
+    {
+      "id": 7,
+      "name": "Eleanor Vance",
+      "title": "Senior Advisor, Cape Town & Coastal",
+      "email": "eleanor@atelierestates.com",
+      "phone": "+27 21 555 0144",
+      "avatarUrl": "/images/agents/eleanor-vance.webp",
+      "bio": "Eleanor’s portfolio spans the Atlantic seaboard, the winelands and the quiet architecture of the Cape. She advises on heritage-sensitive renovations and on the acquisition of land with exceptional natural context.",
+      "specialization": "Cape Coastal & Winelands Estates",
+      "location": "Cape Town",
+      "propertyCount": 2
+    },
+    {
+      "id": 8,
+      "name": "Marcus Thorne",
+      "title": "Head of Developments",
+      "email": "marcus@atelierestates.com",
+      "phone": "+971 4 555 0190",
+      "avatarUrl": "/images/agents/marcus-thorne.webp",
+      "bio": "Marcus leads ATELIER ESTATES’ development advisory practice, working with architects and developers from concept to completion. He advises buyers on floor plates, aspect, specification and the long-term character of a new building.",
+      "specialization": "New Developments & Investment Advisory",
+      "location": "Dubai",
+      "propertyCount": 2
+    }
+  ],
+  "developments": [
+    {
+      "id": 1,
+      "slug": "azure-heights",
+      "name": "Azure Heights",
+      "city": "Dubai",
+      "country": "United Arab Emirates",
+      "location": "Dubai, United Arab Emirates",
+      "developer": "Meridian Development Group",
+      "completionStatus": "Under construction",
+      "completionDate": "Q4 2027",
+      "availableUnits": 38,
+      "totalUnits": 120,
+      "startingPrice": 2400000,
+      "description": "A 42-storey residential tower on the edge of Dubai Marina, designed by an award-winning Singapore studio. Azure Heights pairs generous, light-filled apartments with a landscape of pools, gardens and shaded terraces at the podium level. Residences range from two-bedroom apartments to full-floor penthouses with private pools.",
+      "imageUrl": "/images/developments/azure-heights.webp",
+      "latitude": 25.077,
+      "longitude": 55.133,
+      "featured": true
+    },
+    {
+      "id": 2,
+      "slug": "the-observatory",
+      "name": "The Observatory",
+      "city": "New York",
+      "country": "United States",
+      "location": "New York, United States",
+      "developer": "Halcyon Properties",
+      "completionStatus": "Completed",
+      "completionDate": "2025",
+      "availableUnits": 6,
+      "totalUnits": 42,
+      "startingPrice": 4900000,
+      "description": "A boutique condominium in the Flatiron district, conceived as a quiet counterpoint to the city around it. The Observatory offers full-floor and half-floor residences with direct elevator access, exceptional ceiling heights and a shared roof garden designed by a leading landscape architect.",
+      "imageUrl": "/images/developments/the-observatory.webp",
+      "latitude": 40.744,
+      "longitude": -73.988,
+      "featured": true
+    },
+    {
+      "id": 3,
+      "slug": "emerald-court",
+      "name": "Emerald Court",
+      "city": "London",
+      "country": "United Kingdom",
+      "location": "London, United Kingdom",
+      "developer": "Atelier Development Partners",
+      "completionStatus": "Launching 2027",
+      "completionDate": "Spring 2027",
+      "availableUnits": 24,
+      "totalUnits": 56,
+      "startingPrice": 3150000,
+      "description": "A rare new-build collection of apartments and garden maisonettes in Belgravia, arranged around a private landscaped court. Emerald Court has been designed with the restraint of the surrounding stucco terraces, using handmade brick, bronze and pale stone. Amenities include a spa, a residents’ library and a private garden.",
+      "imageUrl": "/images/developments/emerald-court.webp",
+      "latitude": 51.492,
+      "longitude": -0.16,
+      "featured": true
+    }
+  ]
+}

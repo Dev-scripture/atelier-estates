@@ -6,6 +6,12 @@ A complete full-stack luxury real estate marketplace: editorial front end, Expre
 
 The visual direction is deliberately restrained: warm ivory, deep forest, charcoal and champagne; Cormorant Garamond and Manrope; architectural photography; generous whitespace; measured motion.
 
+![ATELIER ESTATES homepage](docs/atelier-home.jpg)
+
+| Property detail | Admin studio |
+| --- | --- |
+| ![Property detail](docs/atelier-property.jpg) | ![Admin studio](docs/atelier-studio.jpg) |
+
 ---
 
 ## Stack

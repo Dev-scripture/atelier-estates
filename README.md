@@ -2,6 +2,11 @@
 
 **Exceptional Properties. Extraordinary Living.**
 
+[![CI](https://github.com/Dev-scripture/atelier-estates/actions/workflows/ci.yml/badge.svg)](https://github.com/Dev-scripture/atelier-estates/actions/workflows/ci.yml)
+[![React](https://img.shields.io/badge/React-19-171A18?logo=react)](https://react.dev)
+[![Express](https://img.shields.io/badge/Express-5-203B32?logo=express)](https://expressjs.com)
+[![SQLite](https://img.shields.io/badge/SQLite-node%3Asqlite-B79A70?logo=sqlite)](https://nodejs.org/api/sqlite.html)
+
 A complete full-stack luxury real estate marketplace: editorial front end, Express API, SQLite database, secure authentication, property submissions with editorial approval, favourites, enquiries, viewing appointments, interactive maps and a protected administrative studio.
 
 The visual direction is deliberately restrained: warm ivory, deep forest, charcoal and champagne; Cormorant Garamond and Manrope; architectural photography; generous whitespace; measured motion.
